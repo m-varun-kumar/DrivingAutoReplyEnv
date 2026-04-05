@@ -1,0 +1,8 @@
+
+name: driving-auto-reply-env
+description: AI environment for detecting driving and sending auto replies
+
+tasks:
+  - name: easy
+  - name: medium
+  - name: hard
